@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">칠교 아틀리에</string>
+    <string name="title_activity_main">칠교 아틀리에</string>
+    <string name="package_name">com.tangramatelier.app</string>
+    <string name="custom_url_scheme">com.tangramatelier.app</string>
+</resources>

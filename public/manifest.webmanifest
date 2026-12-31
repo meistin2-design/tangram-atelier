@@ -1,0 +1,18 @@
+{
+  "name": "칠교 아틀리에 · Tangram Puzzle",
+  "short_name": "칠교 아틀리에",
+  "description": "따뜻한 원목 감성과 정밀한 자석 스냅이 살아있는 칠교놀이(Tangram) 퍼즐",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F7F3EC",
+  "theme_color": "#F7F3EC",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+node_modules/
+dist/
+.env*
+coverage/
+*.tsbuildinfo
+.DS_Store
+
+# Android / Gradle build outputs (keep android/ source & wrapper tracked for GitHub Actions)
+android/.gradle/
+android/build/
+android/app/build/
+android/capacitor-cordova-android-plugins/build/
+android/local.properties
+android/.idea/
+*.iml
+*.jks
+*.keystore
+
+# Host home-directory dotfiles (excluded so only project files are committed)
+.android/
+.bash_logout
+.bashrc
+.cache/
+.config/
+.gemini/
+.gradle/
+.npm/
+.profile
+.gcloudignore
+bun.lock
